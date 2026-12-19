@@ -7,7 +7,7 @@ draft: false
 tags: ["repodocs-ai", "API", "docs", "tools", "technical-writing", "build-log"]
 description: "Templates without guardrails just move the inconsistency problem one level upstream. RepoDocs AI adds structure, AI-assisted drafting workflows, and validation in one installable system for SaaS API teams."
 discussionPrompt: "What breaks first in your API documentation workflow — the structure, the drafting speed, or the review process?"
-
+narration: "repodocs-ai-blog.mp3"
 ---
 
 Most API documentation problems are not writing problems. They are structure problems. Format problems. Consistency problems. The kind that compound quietly until a developer opens your docs at 11pm and cannot tell whether the endpoint they're reading is current, deprecated, or simply documented differently from the one before it.

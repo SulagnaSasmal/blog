@@ -11,6 +11,7 @@ cover:
   alt: "An agent reading one answer from three federated doc sources"
   relative: false
   hiddenInSingle: true
+narration: "federation-solved-discovery-not-agreement.mp3"
 ---
 
 An agent answers a question. You trace it back to check the answer. Every source it drew from is correct. The answer is still wrong. Federation ships this failure quietly, and nothing in the architecture warns you it is happening.
