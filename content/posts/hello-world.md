@@ -5,6 +5,7 @@ slug: "why-this-blog-exists"
 draft: false
 tags: ["meta", "technical-writing", "docs-systems"]
 description: "Why this blog exists, what I am building, and what kind of documentation work this space will cover."
+narration: "hello-world.mp3"
 ---
 
 I built this blog to document the work behind the documentation.

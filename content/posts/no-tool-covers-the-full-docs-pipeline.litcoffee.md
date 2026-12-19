@@ -6,7 +6,7 @@ slug: "no-tool-covers-the-full-docs-pipeline"
 draft: false  
 tags: ["docs", "strategy"]  
 description: "I spent twenty years assembling documentation pipelines from a patchwork of tools. DocForge is an interactive prototype of what an integrated Docs-as-Code platform could look like: six modules covering the full pipeline from Markdown source to multi-format output, with DITA topic typing, Vale style linting, and CI/CD monitoring under one roof."
-
+narration: "no-tool-covers-the-full-docs-pipeline.mp3"
 ---
 
 Documentation engineers build the infrastructure that ships products to readers. We wire up Git repos, configure linters, write CI/CD workflows, wrangle multi-format outputs, and maintain content taxonomies. We do all of this across a patchwork of tools that were never designed to work together.  

@@ -1,0 +1,27 @@
+{{- /*
+  "Listen to this article" player, placed by layouts/_default/single.html.
+  Set in front matter:  narration: "my-post.mp3"
+  Looks in the post's own folder first, then in static/audio/.
+  Kept out of the post body so the player text never leaks into summaries.
+*/ -}}
+{{- with .Params.narration -}}
+  {{- $src := "" -}}
+  {{- with $.Resources.GetMatch . -}}
+    {{- $src = .RelPermalink -}}
+  {{- else -}}
+    {{- $file := printf "audio/%s" . -}}
+    {{- if fileExists (printf "static/%s" $file) -}}{{- $src = relURL $file -}}{{- end -}}
+  {{- end -}}
+  {{- if $src -}}
+<figure class="listen" style="margin:1.5rem 0;padding:1rem 1.25rem;border:1px solid var(--border);border-radius:8px;">
+  <figcaption style="margin:0 0 .5rem;font-weight:600;">Listen to this article</figcaption>
+  <audio controls preload="none" style="width:100%;" aria-label="Listen to this article">
+    <source src="{{ $src }}" type="audio/mpeg">
+    Your browser does not support audio playback.
+  </audio>
+  <p style="margin:.4rem 0 0;font-size:13px;color:var(--secondary);">Narrated by an AI voice</p>
+</figure>
+  {{- else -}}
+    {{- warnf "narration: %q not found for %s" . $.File.Path -}}
+  {{- end -}}
+{{- end -}}

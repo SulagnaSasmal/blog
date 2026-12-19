@@ -7,7 +7,7 @@ draft: false
 tags: ["doccraft", "AI", "technical-writing", "build-log", "tools"]
 description: "Not a prompt wrapper. Not a fancier autocomplete. A tool that thinks the way technical writers think, before it writes a single word."
 discussionPrompt: "When was the last time an AI tool generated documentation that passed your review without edits? Not 'good enough to fix.' Actually passed."
-
+narration: "doccraft-ai-documentation-tool-build-log.mp3"
 ---
 
 Every technical writer I know has the same complicated relationship with AI documentation tools.

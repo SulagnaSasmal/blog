@@ -7,6 +7,7 @@ description: "Single-sourcing solved coordination between human authors. It does
 summary: "When the chatbot answers first and your page is the data source behind it, you are not writing the last thing the user reads. You are writing the input to whatever writes it. Here is what that changes."
 ShowReadingTime: true
 ShowToc: false
+narration: "the-docs-page-is-the-backend-now.mp3"
 ---
 
 In Part 2, I took one sentence and traced it across four surfaces. The warning that mattered fell off three of them. The diagnosis was coordination: four surfaces, four authors, none of them looking at the other three. Single-sourcing is the textbook fix for exactly that. One canonical source, every surface derived from it, no drift.

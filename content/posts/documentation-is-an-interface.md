@@ -7,7 +7,7 @@ draft: false
 tags: ["docs", "strategy", "AI", "UX", "technical-writing", "docs-as-interface"]
 description: "How documentation becomes an interface when AI pulls it into the product, what technical writers and UX designers are each missing, and what a converged model looks like."  
 discussionPrompt: "Where does your content break when it crosses from docs to product? Not theoretical. A specific moment, a specific failure."
-
+narration: "documentation-is-an-interface.mp3"
 ---
 
 Technical writers build content. UX designers build interfaces. For twenty years, these two disciplines have operated in separate buildings, separate tools, separate reporting lines.

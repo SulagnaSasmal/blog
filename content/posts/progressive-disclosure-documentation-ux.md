@@ -4,6 +4,7 @@ summary: "Part 2 of Docs as Interface. Most teams read progressive disclosure as
 date: 2026-04-21
 author: "Sulagna Sasmal"
 tags: ["docs", "ux", "strategy", "documentation-ux", "technical-writing", "docs-as-interface"]
+narration: "progressive-disclosure-documentation-ux.mp3"
 ---
 
 Progressive disclosure is the most misunderstood pattern in documentation UX.
