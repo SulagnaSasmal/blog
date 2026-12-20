@@ -15,6 +15,13 @@ hugo server -D        # serve with drafts
 hugo new posts/my-post.md   # new post
 ```
 
+## Styles
+
+The blog uses the same stylesheet as [sulagnasasmal.com](https://sulagnasasmal.com/).
+`assets/css/extended/1-portfolio.css` and `assets/js/portfolio.js` are copies of
+`assets/site.css` and `assets/site.js` in the `sulagnasasmal-site` repository. Change them
+there first, then copy them here. Blog-only rules go in `assets/css/extended/2-blog.css`.
+
 ## Publishing
 
 Push to `main` → GitHub Actions builds and deploys automatically.

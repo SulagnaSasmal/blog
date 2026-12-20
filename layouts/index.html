@@ -1,62 +1,29 @@
 {{- define "main" }}
-{{- $posts := where site.RegularPages "Section" "posts" }}
-{{- $posts = where $posts "Draft" false }}
-{{- $posts = sort $posts "Date" "desc" }}
-{{- $featured := first 1 $posts }}
-{{- $archive := after 1 $posts }}
+{{- $posts := sort (where site.RegularPages "Section" "posts") "Date" "desc" }}
+<section class="band page-head">
+  <div class="wrap">
+    <h1>Notes from documentation engineering work</h1>
+    <p>Design decisions, tools I studied, challenges, and observations from building documentation systems in fintech, compliance and enterprise platforms.</p>
+  </div>
+</section>
 
-<div class="blog-home">
+{{- range first 1 $posts }}
+<section class="section">
+  <div class="wrap lead">
+    <p class="head-meta">Latest post · <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time> · {{ .ReadingTime }} min read</p>
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p>{{ .Description | default (.Summary | plainify) }}</p>
+    <a class="btn btn-main" href="{{ .RelPermalink }}">Read this post</a>
+  </div>
+</section>
+{{- end }}
 
-  <header class="blog-intro reveal-on-scroll">
-    <p class="blog-intro-text">Notes from documentation engineering work. Design decisions, tools I studied, challenges, and observations from building documentation systems in FinTech, compliance, and enterprise platforms.</p>
-    <nav class="blog-ref-links">
-      <a href="https://sulagnasasmal.com" target="_blank" rel="noopener">Portfolio ↗</a>
-      <a href="https://github.com/SulagnaSasmal" target="_blank" rel="noopener">GitHub ↗</a>
-      <a href="https://linkedin.com/in/sulagnasasmal" target="_blank" rel="noopener">LinkedIn ↗</a>
-    </nav>
-  </header>
-
-  {{- range $featured }}
-  <article class="post-lead reveal-on-scroll" data-reveal="up">
-    <div class="post-lead-header">
-      <div class="post-lead-meta">
-        <time class="post-lead-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "January 2, 2006" }}</time>
-        <span class="post-lead-reading-time">{{ .ReadingTime }} min read</span>
-      </div>
-      <div class="post-lead-tags">
-        {{- with .Params.tags }}{{- range first 3 . }}
-        <a href="{{ "tags/" | relURL }}{{ . | urlize }}/" class="post-tag">{{ . }}</a>
-        {{- end }}{{- end }}
-      </div>
-    </div>
-    <h2 class="post-lead-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
-    <p class="post-lead-desc">{{ .Description | default (.Summary | plainify) }}</p>
-    <a class="post-lead-cta" href="{{ .RelPermalink }}">Read this post</a>
-  </article>
-  {{- end }}
-
-  {{- if $archive }}
-  <section class="post-archive stagger-children">
-    <h3 class="archive-label">Earlier posts</h3>
-    {{- range $archive }}
-    <article class="post-row stagger-item">
-      <div class="post-row-datecol">
-        <time class="post-row-date" datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "Jan 2006" }}</time>
-        <span class="post-row-reading-time">{{ .ReadingTime }} min</span>
-      </div>
-      <div class="post-row-body">
-        <h3 class="post-row-title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
-        <p class="post-row-desc">{{ .Description | default (.Summary | plainify | truncate 160) }}</p>
-        <div class="post-row-tags">
-          {{- with .Params.tags }}{{- range first 2 . }}
-          <a href="{{ "tags/" | relURL }}{{ . | urlize }}/" class="post-tag">{{ . }}</a>
-          {{- end }}{{- end }}
-        </div>
-      </div>
-    </article>
-    {{- end }}
-  </section>
-  {{- end }}
-
-</div>
+{{- with after 1 $posts }}
+<section class="section butter">
+  <div class="wrap">
+    <div class="section-head"><h2>Earlier posts</h2></div>
+    {{ partial "post-list.html" . }}
+  </div>
+</section>
+{{- end }}
 {{- end }}

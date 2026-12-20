@@ -1,0 +1,24 @@
+{{- define "main" }}
+<section class="band page-head">
+  <div class="wrap">
+    {{- if eq .Kind "term" }}
+    <p class="head-meta"><a href="{{ "tags/" | absURL }}">Topics</a></p>
+    {{- end }}
+    <h1>{{ if eq .Kind "section" }}All posts{{ else }}{{ .Title }}{{ end }}</h1>
+    {{- with .Description }}<p>{{ . | markdownify }}</p>{{ end }}
+  </div>
+</section>
+<section class="section">
+  <div class="wrap">
+    {{ .Content }}
+    {{- $paginator := .Paginate (union .RegularPages .Sections) }}
+    {{ partial "post-list.html" $paginator.Pages }}
+    {{- if gt $paginator.TotalPages 1 }}
+    <nav class="pager" aria-label="Pages">
+      {{- if $paginator.HasPrev }}<a class="btn" href="{{ $paginator.Prev.URL | absURL }}">Newer posts</a>{{ end }}
+      {{- if $paginator.HasNext }}<a class="btn" href="{{ $paginator.Next.URL | absURL }}">Older posts</a>{{ end }}
+    </nav>
+    {{- end }}
+  </div>
+</section>
+{{- end }}
