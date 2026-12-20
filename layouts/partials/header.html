@@ -1,0 +1,21 @@
+{{- /* The same header as sulagnasasmal.com, so the blog and portfolio read as one site. */ -}}
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="https://sulagnasasmal.com/">Sulagna Sasmal</a>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="https://sulagnasasmal.com/#portfolio">Work</a>
+      <a href="https://sulagnasasmal.com/#tools">Tools</a>
+      <a href="https://sulagnasasmal.com/#experience">Experience</a>
+      <a href="{{ "" | absLangURL }}"{{ if .IsHome }} aria-current="page"{{ else }} aria-current="true"{{ end }}>Writing</a>
+      <a href="https://sulagnasasmal.com/#about">About</a>
+      <a class="btn btn-main" href="https://sulagnasasmal.com/#contact">Contact</a>
+    </nav>
+    <button class="icon-btn" id="theme-btn" type="button" aria-label="Switch colour theme">
+      <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+      <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14A8.5 8.5 0 1 1 10 3.5a6.8 6.8 0 0 0 10.5 10.5z"/></svg>
+    </button>
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="site-nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>

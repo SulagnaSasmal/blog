@@ -1,0 +1,14 @@
+{{- define "main" }}
+<section class="band page-head">
+  <div class="wrap"><h1>{{ if eq .Title "Tags" }}Topics{{ else }}{{ .Title }}{{ end }}</h1></div>
+</section>
+<section class="section">
+  <div class="wrap narrow">
+    <ul class="tag-index">
+      {{- range .Data.Terms.Alphabetical }}
+      <li><a href="{{ .Page.RelPermalink }}"><span>{{ .Page.LinkTitle }}</span><span>{{ .Count }} {{ if eq .Count 1 }}post{{ else }}posts{{ end }}</span></a></li>
+      {{- end }}
+    </ul>
+  </div>
+</section>
+{{- end }}
