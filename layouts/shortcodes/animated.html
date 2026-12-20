@@ -1,0 +1,2 @@
+{{- /* Animated figure. Usage: {{< animated "scores" >}}. Graphics live in layouts/partials/animated/; single.html loads the CSS and JS. */ -}}
+{{- partial (printf "animated/%s.html" (.Get 0)) . -}}
