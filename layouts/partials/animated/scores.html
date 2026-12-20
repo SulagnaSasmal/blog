@@ -1,0 +1,23 @@
+{{- /* Edit scores here: name, Kin Score, agent readiness, is it a core banking platform. */ -}}
+{{- $rows := slice
+  (slice "Plaid" 83.2 53 false)
+  (slice "Stripe" 82.1 60 false)
+  (slice "Temenos" 54.5 34 true)
+  (slice "Razorpay" 52.0 44 false)
+  (slice "BP" 48.8 45 false)
+  (slice "Mambu" 37.0 26 true)
+  (slice "Thought Machine" 34.4 28 true)
+  (slice "Tuum" 32.1 31 true)
+  (slice "Constantinople" 19.4 0 true)
+-}}
+<figure class="an an-scores" data-dur="2400">
+<figcaption>Payments leaders score above 80; core banking platforms score 19 to 55</figcaption>
+<div class="an-key"><span><i aria-hidden="true"></i>Payments and other</span><span class="core"><i aria-hidden="true"></i>Core banking (bold names)</span></div>
+<div role="table" aria-label="Kin Scores and agent readiness, December 2026">
+<div role="row" class="an-row an-head"><span role="columnheader">Company</span><span role="columnheader">Kin Score, 0 to 100</span><span role="columnheader">Agent readiness</span></div>
+{{- range $i, $r := $rows }}
+{{- $v := printf "%.1f" (float (index $r 1)) }}
+<div role="row" class="an-row{{ if index $r 3 }} core{{ end }}" style="--i:{{ $i }}"><span role="rowheader">{{ index $r 0 }}</span><span role="cell" class="an-plot"><i class="an-bar" style="--v:{{ $v }}" aria-hidden="true"></i><span class="an-num" data-v="{{ $v }}">{{ $v }}</span></span><span role="cell">{{ index $r 2 }}</span></div>
+{{- end }}
+</div>
+</figure>
