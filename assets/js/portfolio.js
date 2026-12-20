@@ -86,9 +86,6 @@
     (open ? input : toggle).focus();
   }
   toggle.addEventListener('click', function () { setChat(chat.hidden); });
-  document.querySelectorAll('[data-ask]').forEach(function (btn) {
-    btn.addEventListener('click', function () { setChat(true); ask(btn.dataset.ask); });
-  });
   document.getElementById('chat-close').addEventListener('click', function () { setChat(false); });
   chat.addEventListener('keydown', function (e) { if (e.key === 'Escape') setChat(false); });
 
