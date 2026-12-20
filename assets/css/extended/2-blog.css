@@ -1,0 +1,106 @@
+/* Blog styles. The look comes from 1-portfolio.css, which is a copy of
+   assets/site.css in the sulagnasasmal-site repository. Don't edit that copy:
+   change it there, then copy it here. Only blog-specific rules belong in this file. */
+
+/* The theme's own colour names, mapped to the shared ones */
+:root, [data-theme="dark"] {
+  --theme: var(--page); --entry: var(--page); --primary: var(--ink); --content: var(--ink);
+  --secondary: var(--muted); --tertiary: var(--line); --border: var(--line); --code-bg: var(--tint);
+  --code-block-bg: #221c35;
+  --accent-1: var(--link); --accent-text: var(--link); --accent-2: var(--c1); --accent-3: var(--c4); --accent-4: var(--c2);
+}
+
+/* Undo theme layout that clashes with the shared rules */
+.main { max-width: none; min-height: 60vh; padding: 0; }
+body.list, [data-theme="dark"] body.list { background: var(--page); }
+.nav { max-width: none; margin-inline: 0; line-height: inherit; }
+.page-header, .post-header { margin: 0; }
+.top-link { right: 1.25rem; bottom: 1.25rem; width: 48px; height: 48px; padding: 16px; border: 1px solid var(--line); background: var(--page); color: var(--ink); }
+.top-link:focus-visible { outline: 3px solid var(--link); }
+
+.narrow { max-width: calc(46rem + 2 * var(--gutter)); }
+.head-meta { margin-bottom: 1rem; color: var(--muted); font-size: .9375rem; }
+.page-head .head-meta { margin: 0 0 1rem; font-size: .9375rem; }
+.page-head h1 { max-width: 24ch; }
+.post .page-head h1 { max-width: none; font-size: clamp(2rem, 4.4vw, 3.1rem); line-height: 1.1; }
+.home-links { display: flex; flex-wrap: wrap; gap: .25rem 1.5rem; margin-top: 1.4rem; }
+.home-links a, .tags a { display: inline-block; padding-block: .6rem; }
+.section .head-meta + h2, .lead h2 { max-width: 24ch; }
+.lead h2 { font-size: clamp(1.85rem, 3.8vw, 2.9rem); }
+.lead h2 a { color: inherit; text-decoration: none; }
+.lead h2 a:hover { text-decoration: underline; text-decoration-color: var(--link); text-decoration-thickness: 3px; }
+.lead p { max-width: 42rem; margin: 1.1rem 0 1.6rem; font-size: 1.1875rem; color: var(--muted); }
+.lead .head-meta { margin: 0 0 .8rem; font-size: .9375rem; }
+.tags { display: flex; flex-wrap: wrap; gap: 0 1.25rem; font-size: .9375rem; }
+.tag-index li { padding-block: .2rem; border-top: 1px solid var(--line); }
+.tag-index a { display: flex; justify-content: space-between; padding-block: .8rem; }
+.pager { display: flex; justify-content: space-between; margin-top: 2rem; }
+
+/* Reading progress on posts */
+.progress-bar { position: fixed; inset: 0 0 auto; z-index: 60; height: 4px; transform: scaleX(var(--scroll-progress, 0)); transform-origin: left; background: linear-gradient(90deg, var(--c1), var(--c2), var(--c3), var(--c4)); }
+
+/* Post text */
+.post-body { padding-block: clamp(2.5rem, 5vw, 4rem); }
+.post-content { margin: 0; font-size: 1.125rem; line-height: 1.75; }
+.post-content h2 { margin: 3rem 0 1rem; font-size: clamp(1.6rem, 3vw, 2rem); }
+.post-content h3 { margin: 2.25rem 0 .75rem; font-size: 1.3rem; }
+.post-content h4 { margin: 1.75rem 0 .5rem; font-size: 1.125rem; }
+.post-content p, .post-content ul, .post-content ol, .post-content table, .post-content figure { margin-bottom: 1.35rem; }
+.post-content ul { list-style: disc; }
+.post-content ol { list-style: decimal; }
+.post-content ul, .post-content ol { padding-inline-start: 1.4rem; }
+.post-content li::marker { color: var(--link); }
+.post-content a { box-shadow: none; }
+.post-content a code { box-shadow: none; }
+.anchor { color: var(--muted); }
+.post-content blockquote { margin: 2rem 0; padding: 1.1rem 1.4rem; border: 0; border-radius: var(--radius); background: var(--lilac); font-size: 1.1875rem; }
+.post-content blockquote p:last-child { margin-bottom: 0; }
+.post-content hr { height: 1px; margin: 2.75rem 0; background: var(--line); }
+.post-content code { margin: 0; padding: .15em .35em; border-radius: 4px; font: .9em var(--mono); background: var(--tint); }
+.post-content pre code { padding: 1.1rem 1.25rem; font-size: .9375rem; line-height: 1.65; border-radius: var(--radius); word-break: normal; color: #f3f0fb; }
+.post-content table { display: block; overflow-x: auto; border-collapse: collapse; }
+.post-content table th, .post-content table:not(.highlighttable, .highlight table, .gist .highlight) td { padding: .7rem .9rem .7rem 0; }
+.copy-code { min-height: 32px; padding: 0 .7rem; font: 600 .875rem var(--sans); color: #fff; background: #4a4168; }
+pre:focus-within .copy-code, div.highlight:focus-within .copy-code { display: block; }
+
+.post-content figure { margin: 2.25rem 0; }
+.post-content figure img { width: 100%; margin: 0; border: 1px solid var(--line); border-radius: var(--radius); background: #fbf7f1; }
+.post-content figure > figcaption, .post-content figure > figcaption > p { margin: .7rem 0 0; color: var(--muted); font-size: .9375rem; font-weight: 400; }
+.post-content .diagram-note { margin-top: -.75rem; color: var(--muted); font-size: 1rem; }
+.listen { margin: 0 0 2.5rem !important; border-radius: var(--radius) !important; background: var(--tint); }
+.listen p { font-size: .9375rem !important; }
+
+/* After the post */
+.post-footer { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); }
+.paginav { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 1.5rem; line-height: 1.4; border: 0; background: none; }
+.paginav a, .paginav .prev, .paginav .next { display: block; width: 100%; max-width: none; padding: 1rem 1.15rem; border: 1.5px solid var(--line); border-radius: var(--radius); color: var(--ink); font-weight: 650; text-decoration: none; }
+.paginav a:hover { border-color: var(--link); background: none; color: var(--link); }
+.paginav .next { grid-column: 2; margin: 0; text-align: right; }
+.paginav .title { color: var(--muted); font-size: .9375rem; font-weight: 400; letter-spacing: 0; text-transform: none; }
+.post-interactions { margin-top: 2.5rem; }
+.reaction-chips, .share-group { display: flex; flex-wrap: wrap; align-items: center; gap: .6rem; margin-bottom: 1rem; }
+.reaction-label, .share-label { flex-basis: 100%; font-weight: 650; }
+.chip, .share-btn { display: inline-flex; align-items: center; min-height: 44px; padding: .4rem 1rem; border: 1.5px solid var(--line); border-radius: 22px; background: var(--page); color: var(--ink); font-size: 1rem; font-weight: 600; text-decoration: none; }
+.chip:hover, .share-btn:hover { border-color: var(--link); color: var(--link); }
+.chip.active { border-color: var(--link); background: var(--link); color: var(--on-link); }
+.share-btn.copied { border-color: var(--c4); color: var(--c4); }
+.comments-heading { margin: 2.5rem 0 1rem; font-size: 1.6rem; }
+.discussion-prompt { margin-bottom: 1.5rem; font-size: 1.1875rem; }
+.comments-sub { margin-bottom: 1.5rem; color: var(--muted); }
+.giscus, .giscus-frame { width: 100%; }
+
+/* Embedded demos */
+.demo-window { margin: 2.25rem 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); }
+.demo-titlebar { display: flex; align-items: center; gap: 1rem; padding: .5rem 1rem; background: var(--lilac); font-size: .9375rem; }
+.demo-dots, .demo-badge { display: none; }
+.demo-title { margin-right: auto; font-weight: 650; }
+.demo-open { padding-block: .6rem; }
+
+@media (max-width: 680px) {
+  .paginav { grid-template-columns: minmax(0, 1fr); }
+  .paginav .next { grid-column: auto; text-align: left; }
+  /* Diagrams are drawn 820 px wide. Let them scroll sideways instead of shrinking the labels until nobody can read them. */
+  .post-content figure:not(.listen) { overflow-x: auto; }
+  .post-content figure img { min-width: 640px; max-width: none; }
+  .post-content figure > figcaption { position: sticky; left: 0; }
+}

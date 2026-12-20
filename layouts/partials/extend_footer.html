@@ -1,6 +1,3 @@
-{{ $js := resources.Get "js/custom.js" | minify | fingerprint }}
+{{- /* portfolio.js is a copy of assets/site.js in the sulagnasasmal-site repository. */ -}}
+{{- $js := slice (resources.Get "js/portfolio.js") (resources.Get "js/custom.js") | resources.Concat "js/blog.js" | minify | fingerprint }}
 <script src="{{ $js.RelPermalink }}" defer></script>
-
-{{- if and .IsPage (eq .Section "posts") }}
-{{- partial "post-interactions.html" . }}
-{{- end }}

@@ -10,39 +10,18 @@ theme = "PaperMod"
   ShowReadingTime = true
   ShowShareButtons = false
   ShowPostNavLinks = true
-  ShowBreadCrumbs = true
   ShowCodeCopyButtons = true
   defaultTheme = "auto"   # respects OS dark/light preference
+  disableThemeToggle = true # the header has the portfolio's own switch
 
   [params.assets]
     favicon = "favicon.svg"
     favicon16x16 = "favicon.svg"
     favicon32x32 = "favicon.svg"
-    apple_touch_icon = "favicon.svg"
+    apple_touch_icon = "apple-touch-icon.png"
     safari_pinned_tab = "safari-pinned-tab.svg"
-    # Matches --theme in custom.css. PaperMod emits an unscoped theme-color
-    # meta before extend_head, and browsers take the first matching tag, so
-    # this value wins over the scheme-scoped pair there. Keeping it equal to
-    # the light background beats the accent orange, which clashed in dark mode.
-    theme_color = "#f6f0e7"
-    msapplication_TileColor = "#b46836"
-
-  [params.footer]
-    text = "[Portfolio](https://sulagnasasmal.com/)"
-
-[menu]
-  [[menu.main]]
-    name = "Posts"
-    url = "/posts/"
-    weight = 1
-  [[menu.main]]
-    name = "About"
-    url = "/about/"
-    weight = 2
-  [[menu.main]]
-    name = "Portfolio"
-    url = "https://sulagnasasmal.com/"
-    weight = 3
+    theme_color = "#ffffff"
+    msapplication_TileColor = "#6431c4"
 
 [pagination]
   pagerSize = 10
