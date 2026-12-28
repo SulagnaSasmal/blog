@@ -3,3 +3,7 @@
 <meta name="theme-color" content="#14121d" media="(prefers-color-scheme: dark)">
 {{- /* Same theme script as the portfolio. It runs before the page is drawn, so the colours don't flash. */}}
 <script>(function(d){d.classList.add('js');var t;try{t=localStorage.getItem('ss-theme')}catch(e){}d.dataset.theme=t||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light')})(document.documentElement)</script>
+
+{{- if hugo.IsProduction }}
+<script src="{{ "js/analytics.js" | relURL }}" defer></script>
+{{- end }}
