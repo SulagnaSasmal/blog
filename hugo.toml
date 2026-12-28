@@ -1,5 +1,5 @@
 baseURL = "https://sulagnasasmal.github.io/blog/"
-languageCode = "en-us"
+locale = "en-us"
 timeZone = "Asia/Kolkata"
 title = "Sulagna Sasmal"
 theme = "PaperMod"
