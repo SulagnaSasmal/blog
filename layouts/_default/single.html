@@ -29,6 +29,7 @@
       {{- end }}
       {{- if (.Param "ShowPostNavLinks") }}{{- partial "post_nav_links.html" . }}{{ end }}
     </footer>
+    {{- if $isPost }}{{ partial "subscribe.html" . }}{{ end }}
     {{- if $isPost }}{{ partial "post-interactions.html" . }}{{ end }}
   </div>
 </article>

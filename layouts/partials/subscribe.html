@@ -1,0 +1,13 @@
+{{- /* New-post email sign-up. Set params.buttondownUser in hugo.toml to show it. Buttondown stores the addresses. */ -}}
+{{- with site.Params.buttondownUser }}
+<form class="subscribe" action="https://buttondown.com/api/emails/embed-subscribe/{{ . }}" method="post">
+  <h2>Docs as Interface</h2>
+  <p class="subscribe-intro">Get an email when I publish a new post about API documentation, docs-as-code, or writing for people and AI tools.</p>
+  <label for="subscribe-email">Your email</label>
+  <div class="subscribe-row">
+    <input id="subscribe-email" name="email" type="email" autocomplete="email" maxlength="254" required aria-describedby="subscribe-note">
+    <button type="submit">Subscribe</button>
+  </div>
+  <p id="subscribe-note">Only new posts, and you can unsubscribe at any time. Buttondown, an email service, stores your address and sends the emails.</p>
+</form>
+{{- end }}
