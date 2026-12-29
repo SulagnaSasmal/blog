@@ -6,6 +6,11 @@ description: "I gave the chat on my portfolio a search over 121 of my own pages.
 tags: ["documentation-engineering", "rag", "ai", "docs-as-interface", "information architecture"]
 series: ["Docs as Interface"]
 author: "Sulagna Sasmal"
+cover:
+  image: "share-card.png"
+  alt: "A chat asked who has the best developer docs in banking. It replies: I don’t have that detail."
+  relative: true
+  hiddenInSingle: true
 showToc: true
 TocOpen: false
 discussionPrompt: "What question should your documentation answer easily, but doesn't? Have you tried asking a chatbot?"
@@ -39,7 +44,7 @@ That second part is what people underestimate. If the search hands over the wron
 
 **I didn't use a vector database.** Most RAG tutorials start with one. With fewer than 1,400 passages, comparing the question with every passage takes a few milliseconds. The search model is 7.6 MB and runs inside the chat's own code.
 
-**I wrote the test before I trusted the result.** I have 50 questions, each labelled with the page that holds the answer. This is how each search does today:
+**I wrote the test before I trusted the result.** I have 50 questions, each labelled with the page that holds the answer. This is how each search did on 29 December 2026, just before I added this post:
 
 | Search | Right page first | Right page in the top five |
 |---|---|---|
