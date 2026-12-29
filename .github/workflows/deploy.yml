@@ -50,3 +50,21 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  # Tells the portfolio to add new posts to its homepage and chat. Its own daily job is the backup.
+  # PORTFOLIO_UPDATE_TOKEN: fine-grained token for the sulagnasasmal-site repo only, with Actions read and write.
+  update-portfolio:
+    runs-on: ubuntu-latest
+    needs: deploy
+    permissions: {}
+    steps:
+      - name: Start the portfolio update
+        env:
+          GH_TOKEN: ${{ secrets.PORTFOLIO_UPDATE_TOKEN }}
+        run: |
+          if [ -z "$GH_TOKEN" ]; then
+            echo "::warning::PORTFOLIO_UPDATE_TOKEN is not set, so the portfolio waits for its daily job."
+            exit 0
+          fi
+          sleep 60 # give the live blog feed time to refresh
+          gh api -X POST repos/SulagnaSasmal/sulagnasasmal-site/actions/workflows/update-blog.yml/dispatches -f ref=main
