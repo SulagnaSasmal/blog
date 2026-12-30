@@ -1,7 +1,7 @@
 ---
 title: "My chatbot read everything I wrote. It still missed the point."
-date: 2026-12-29
-draft: false
+date: 2027-01-04
+draft: true
 description: "I gave the chat on my portfolio a search over 121 of my own pages. The search was the easy part. What it could not find taught me more about writing documentation than about AI."
 tags: ["documentation-engineering", "rag", "ai", "docs-as-interface", "information architecture"]
 series: ["Docs as Interface"]
