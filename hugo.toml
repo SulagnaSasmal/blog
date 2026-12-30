@@ -15,6 +15,12 @@ theme = "PaperMod"
   disableThemeToggle = true # the header has the portfolio's own switch
   buttondownUser = "sulagnasasmal" # shows the email sign-up under each post
 
+  # Stories get their own section on the home page, and no newsletter box.
+  # A section appears once a published post has the same name in its "series".
+  [[params.storySeries]]
+    name = "The Window Seat"
+    intro = "Traveller. Stories from a wandering soul, one place at a time."
+
   [params.assets]
     favicon = "favicon.svg"
     favicon16x16 = "favicon.svg"

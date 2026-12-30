@@ -103,6 +103,9 @@ pre:focus-within .copy-code, div.highlight:focus-within .copy-code { display: bl
   .post-content figure:not(.listen) { overflow-x: auto; }
   .post-content figure img { min-width: 640px; max-width: none; }
   .post-content figure > figcaption { position: sticky; left: 0; }
+  /* Photos fit the screen; only diagrams scroll */
+  .post-content figure.photo { overflow-x: visible; }
+  .post-content figure.photo img { min-width: 0; max-width: 100%; }
 }
 
 /* Tinted section on the home page */

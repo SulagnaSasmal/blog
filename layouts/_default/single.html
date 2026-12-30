@@ -1,11 +1,13 @@
 {{- define "main" }}
 {{- $isPost := eq .Section "posts" }}
+{{- $story := "" }}
+{{- range site.Params.storySeries }}{{ if in $.Params.series .name }}{{ $story = .name }}{{ end }}{{ end }}
 {{- if $isPost }}<div class="progress-bar" aria-hidden="true"></div>{{ end }}
 <article class="post">
   <header class="band page-head">
     <div class="wrap narrow">
       <p class="head-meta">
-        {{- if $isPost }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time> · {{ .ReadingTime }} min read{{ end }}
+        {{- with $story }}{{ . }} · {{ end }}{{- if $isPost }}<time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time> · {{ .ReadingTime }} min read{{ end }}
         {{- if .Draft }} · Draft{{ end -}}
       </p>
       <h1>{{ .Title }}</h1>
@@ -29,7 +31,7 @@
       {{- end }}
       {{- if (.Param "ShowPostNavLinks") }}{{- partial "post_nav_links.html" . }}{{ end }}
     </footer>
-    {{- if $isPost }}{{ partial "subscribe.html" . }}{{ end }}
+    {{- if and $isPost (not $story) }}{{ partial "subscribe.html" . }}{{ end }}
     {{- if $isPost }}{{ partial "post-interactions.html" . }}{{ end }}
   </div>
 </article>
