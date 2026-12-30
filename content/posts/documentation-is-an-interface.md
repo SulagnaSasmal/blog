@@ -118,4 +118,4 @@ That is the gap I am trying to close. Tell me where it hurts.
 
 _Sulagna Sasmal is a Documentation Engineer, Information Architect, and AI Tools Builder. She writes about the systems behind documentation, not just the words inside it._
 
-_Portfolio:_ [_sulagnasasmal.com_](https://sulagnasasmal.com) _· Blog:_ [_sulagnasasmal.github.io/blog_](https://sulagnasasmal.github.io/blog/) _· GitHub:_ [_github.com/SulagnaSasmal_](https://github.com/SulagnaSasmal)
+_Portfolio:_ [_sulagnasasmal.com_](https://sulagnasasmal.com) _· Blog:_ [_sulagnasasmal.com/blog_](https://sulagnasasmal.com/blog/) _· GitHub:_ [_github.com/SulagnaSasmal_](https://github.com/SulagnaSasmal)

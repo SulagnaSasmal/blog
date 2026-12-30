@@ -121,9 +121,9 @@ Not your writing workflow. Your pipeline. The system that takes your source cont
 
 I am asking because I want to know whether the gap I see from twenty years of enterprise documentation is the same gap other people are struggling with, or whether every team's pain is different enough that an integrated tool would miss the mark.
 
-If you have five minutes and want to see what I built, the demo is below. No login. No signup. Start with the Dashboard module — it shows immediately what I mean about pipeline visibility. You can also go straight to the [DocForge platform](https://sulagnasasmal.github.io/Documentation-Center-Platform/index.html).
+If you have five minutes and want to see what I built, the demo is below. No login. No signup. Start with the Dashboard module — it shows immediately what I mean about pipeline visibility. You can also go straight to the [DocForge platform](https://sulagnasasmal.com/Documentation-Center-Platform/index.html).
 
-## {{< demo src="https://sulagnasasmal.github.io/Documentation-Center-Platform/demo.html" title="DocForge—Live Demo" height="720" >}}
+## {{< demo src="https://sulagnasasmal.com/Documentation-Center-Platform/demo.html" title="DocForge—Live Demo" height="720" >}}
 
 _Sulagna Sasmal is a Documentation Engineer, Information Architect, and AI Tools Builder with twenty years of experience in enterprise software documentation. She writes about documentation engineering, Docs-as-Code, and the tools that documentation teams actually need._  
 _Portfolio: sulagnasasmal.com · LinkedIn: linkedin.com/in/sulagnasasmal · GitHub: github.com/SulagnaSasmal_

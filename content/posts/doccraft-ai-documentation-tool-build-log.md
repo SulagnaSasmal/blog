@@ -80,7 +80,7 @@ Then tell me what it got wrong.
 
 The feedback widget is in the tool. Use it. The gap analysis is only as good as the gaps I know about, and I am still learning exactly where it breaks down for working writers in real documentation environments. Your frustrated emoji is more useful to me right now than your polite approval.
 
-If you want to follow the build as it develops, I write about documentation systems, not just documentation, at [sulagnasasmal.github.io/blog](https://sulagnasasmal.github.io/blog/). The next post covers what the feedback data from the first month of real users actually showed, and what I am building because of it.
+If you want to follow the build as it develops, I write about documentation systems, not just documentation, at [sulagnasasmal.com/blog](https://sulagnasasmal.com/blog/). The next post covers what the feedback data from the first month of real users actually showed, and what I am building because of it.
 
 {{< demo src="https://doccraft-ten.vercel.app" title="DocCraft AI — Try the product" badge="Interactive product" height="700" >}}
 
@@ -88,4 +88,4 @@ If you want to follow the build as it develops, I write about documentation syst
 
 *Sulagna Sasmal is a Documentation Engineer and AI Tools Builder with 20 years of enterprise software documentation experience. She builds the systems that create, deliver, and measure documentation, not just the words inside them.*
 
-*Portfolio: [sulagnasasmal.com](https://sulagnasasmal.com) · Blog: [sulagnasasmal.github.io/blog](https://sulagnasasmal.github.io/blog/) · GitHub: [github.com/SulagnaSasmal](https://github.com/SulagnaSasmal) · DocCraft: [doccraft-ten.vercel.app](https://doccraft-ten.vercel.app)*
+*Portfolio: [sulagnasasmal.com](https://sulagnasasmal.com) · Blog: [sulagnasasmal.com/blog](https://sulagnasasmal.com/blog/) · GitHub: [github.com/SulagnaSasmal](https://github.com/SulagnaSasmal) · DocCraft: [doccraft-ten.vercel.app](https://doccraft-ten.vercel.app)*

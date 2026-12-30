@@ -4,9 +4,11 @@
   <div class="wrap">
     <ul>
       <li><a href="https://sulagnasasmal.com/">Portfolio</a></li>
-      <li><a href="{{ "posts/" | absURL }}">All posts</a></li>
+      <li><a href="{{ "posts/" | absURL }}">{{ site.Params.allPostsLabel | default "All posts" }}</a></li>
       <li><a href="{{ "tags/" | absURL }}">Topics</a></li>
-      <li><a href="{{ "about/" | absURL }}">About this blog</a></li>
+      {{- with site.GetPage "/about" }}
+      <li><a href="{{ .RelPermalink }}">About this blog</a></li>
+      {{- end }}
       <li><a href="{{ "index.xml" | absURL }}">RSS</a></li>
       <li><a href="https://github.com/SulagnaSasmal" rel="me">GitHub</a></li>
       <li><a href="https://www.linkedin.com/in/sulagnasasmal/" rel="me">LinkedIn</a></li>

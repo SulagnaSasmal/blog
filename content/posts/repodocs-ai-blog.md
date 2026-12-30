@@ -64,7 +64,7 @@ The shortest path from claim to proof is this:
 
 If after those three steps the system looks credible for your team, the templates, prompts, and examples are there to copy into your own repository and adapt.
 
-The full product is at [sulagnasasmal.github.io/repodocs-ai](https://sulagnasasmal.github.io/repodocs-ai). The repository is open on GitHub.
+The full product is at [sulagnasasmal.com/repodocs-ai](https://sulagnasasmal.com/repodocs-ai). The repository is open on GitHub.
 
 ---
 
@@ -76,4 +76,4 @@ If you are an API team lead, a developer relations engineer, or a technical writ
 
 ---
 
-*Sulagna Sasmal is a Documentation Engineer and AI Tools Builder with 20 years of enterprise software documentation experience. RepoDocs AI is part of her public portfolio at [sulagnasasmal.github.io/ai-doc-tools](https://sulagnasasmal.github.io/ai-doc-tools/).*
+*Sulagna Sasmal is a Documentation Engineer and AI Tools Builder with 20 years of enterprise software documentation experience. RepoDocs AI is part of her public portfolio at [sulagnasasmal.com/ai-doc-tools](https://sulagnasasmal.com/ai-doc-tools/).*

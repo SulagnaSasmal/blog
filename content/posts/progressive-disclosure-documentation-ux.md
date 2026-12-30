@@ -123,4 +123,4 @@ Until then, run the four-tab diagnostic on one concept in your own product this 
 
 *Sulagna Sasmal is a Documentation Engineer, Information Architect, and AI Tools Builder. She writes about the systems behind documentation, not just the words inside it.*
 
-*Portfolio: [sulagnasasmal.com](https://sulagnasasmal.com) · Blog: [sulagnasasmal.github.io/blog](https://sulagnasasmal.github.io/blog/) · GitHub: [github.com/SulagnaSasmal](https://github.com/SulagnaSasmal)*
+*Portfolio: [sulagnasasmal.com](https://sulagnasasmal.com) · Blog: [sulagnasasmal.com/blog](https://sulagnasasmal.com/blog/) · GitHub: [github.com/SulagnaSasmal](https://github.com/SulagnaSasmal)*

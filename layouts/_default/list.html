@@ -4,7 +4,7 @@
     {{- if eq .Kind "term" }}
     <p class="head-meta"><a href="{{ "tags/" | absURL }}">Topics</a></p>
     {{- end }}
-    <h1>{{ if eq .Kind "section" }}All posts{{ else }}{{ .Title }}{{ end }}</h1>
+    <h1>{{ if eq .Kind "section" }}{{ site.Params.allPostsLabel | default "All posts" }}{{ else }}{{ .Title }}{{ end }}</h1>
     {{- with .Description }}<p>{{ . | markdownify }}</p>{{ end }}
   </div>
 </section>

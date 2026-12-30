@@ -1,4 +1,6 @@
-{{- /* The same header as sulagnasasmal.com, so the blog and portfolio read as one site. */ -}}
+{{- /* The same header as sulagnasasmal.com. The travel site (SulagnaSasmal/travel) uses these layouts too and sets params.siteSection. */ -}}
+{{- $section := site.Params.siteSection | default "blog" -}}
+{{- $current := cond .IsHome "page" "true" -}}
 <header class="site-header">
   <div class="wrap">
     <a class="brand" href="https://sulagnasasmal.com/">Sulagna Sasmal</a>
@@ -6,7 +8,8 @@
       <a href="https://sulagnasasmal.com/#portfolio">Work</a>
       <a href="https://sulagnasasmal.com/#tools">Tools</a>
       <a href="https://sulagnasasmal.com/#experience">Experience</a>
-      <a href="{{ "" | absLangURL }}"{{ if .IsHome }} aria-current="page"{{ else }} aria-current="true"{{ end }}>Writing</a>
+      <a href="https://sulagnasasmal.com/blog/"{{ if eq $section "blog" }} aria-current="{{ $current }}"{{ end }}>Blog</a>
+      <a href="https://sulagnasasmal.com/travel/"{{ if eq $section "travel" }} aria-current="{{ $current }}"{{ end }}>Travel</a>
       <a href="https://sulagnasasmal.com/#about">About</a>
       <a class="btn btn-main" href="https://sulagnasasmal.com/#contact">Contact</a>
     </nav>

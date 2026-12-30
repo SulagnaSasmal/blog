@@ -1,9 +1,5 @@
 {{- define "main" }}
-{{- $all := sort (where site.RegularPages "Section" "posts") "Date" "desc" }}
-{{- /* Series with a section of their own below. Everything else is a documentation post. */ -}}
-{{- $own := slice }}
-{{- range site.Params.storySeries }}{{ $own = $own | append (where $all "Params.series" "intersect" (slice .name)) }}{{ end }}
-{{- $posts := $all | complement $own }}
+{{- $posts := sort (where site.RegularPages "Section" "posts") "Date" "desc" }}
 <section class="band page-head">
   <div class="wrap">
     <h1>Notes from documentation engineering work</h1>
@@ -29,17 +25,5 @@
     {{ partial "post-list.html" . }}
   </div>
 </section>
-{{- end }}
-
-{{- range site.Params.storySeries }}
-{{- $intro := .intro }}{{ $name := .name }}
-{{- with where $all "Params.series" "intersect" (slice .name) }}
-<section class="section">
-  <div class="wrap">
-    <div class="section-head"><h2>{{ $name }}</h2><p>{{ $intro }}</p></div>
-    {{ partial "post-list.html" . }}
-  </div>
-</section>
-{{- end }}
 {{- end }}
 {{- end }}
